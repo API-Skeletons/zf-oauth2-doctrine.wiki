@@ -17,7 +17,7 @@ Integration
 -----------
 
 * [Events](Events)
-* [zfcampus/zf-apigility-doctrine Integration](zfcampus-zf-doctrine-apigility-Integration)
+* [zf-apigility-doctrine Integration](zf-doctrine-apigility-Integration)
 
 
 Advanced
