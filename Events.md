@@ -10,7 +10,7 @@ $listenerAggregate = new \Application\EventSubscriber\OAuth2AggregateListener($o
 $doctrineOAuth2Adapter->getEventManager()->attachAggregate($listenerAggregate);
 ```
 
-**`Application\EventSubscriber\OAuth2AggregateListener`**:
+**Application\EventSubscriber\OAuth2AggregateListener**:
 ```php
 namespace Application\EventSubscriber;
 
