@@ -4,4 +4,5 @@ and entity definitions for all aspects of OAuth2 including Authorization Code, A
 Help Pages
 ----------
 * [Entity Relationship Diagram](Entity Relationship Diagram)
-* [Installation and Configuration](Installation and Configuration)
+* [Installation and Application Configuration](Installation and Application Configuration)
+* [Module Configuration](Module Configuration)
