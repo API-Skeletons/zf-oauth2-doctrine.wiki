@@ -1,5 +1,9 @@
 Events are fully supported.  Return values are used if propagation is stopped allowing you to write your own handlers for any OAuth2 Adapter method.  Each function which implements the OAuth2 interfaces may be attached to and optionally overridden.
 
+
+Example Event Attachment
+------------------------
+
 **Module.php onBootstrap**:
 ```php
 $doctrineOAuth2Adapter = $e->getParam('application')
