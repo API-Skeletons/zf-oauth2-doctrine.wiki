@@ -1,10 +1,6 @@
-Events
-------
+Events are fully supported.  Return values are used if propagation is stopped allowing you to write your own handlers for any OAuth2 Adapter method.
 
-Zend Framework 2 events are fully supported.  Return values are used if propagation is stopped allowing you to write your own handlers for any OAuth2 Adapter method.
-
-
-Module.php `onBootstrap`
+**Module.php `onBootstrap`**:
 ```php
         $doctrineOAuth2Adapter = $e->getParam('application')
             ->getServiceManager()
@@ -14,7 +10,7 @@ Module.php `onBootstrap`
         $doctrineOAuth2Adapter->getEventManager()->attachAggregate($listenerAggregate);
 ```
 
-`Application\EventSubscriber\OAuth2AggregateListener`
+**`Application\EventSubscriber\OAuth2AggregateListener`**:
 ```php
 namespace Application\EventSubscriber;
 
