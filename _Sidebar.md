@@ -22,5 +22,5 @@ Integration
 
 Advanced
 --------- 
+* [Override Default Entities](Override Default Entities)
 * [Configuration of Multiple OAuth2 Instances](Configuration of Multiple OAuth2 Instances)
-* [Override default entities for BIGINT columns](Override default entities for BIGINT columns)
