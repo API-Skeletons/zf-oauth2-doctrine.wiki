@@ -16,3 +16,9 @@ The AuthorizationCode entity is used when a User connects from an application us
 The Scope entities are many to many relationships for Client, AuthorizationCode, AccessToken and RefreshToken.  Scopes dictate what permissions a Client has into the API.
 
 There is a one to one relationship from Client to PublicKey.  This is because the encryption side of OAuth2 is less common and to encapsulate the encryption fields into the PublicKey entity.  The JWT and JTI entities provide full support and their use in encryption falls outside the scope of this documentation.
+
+
+Database Table Namespaces
+-------------------------
+
+All OAuth2 tables are suffixed with _OAuth2 such as Client_OAuth2.  You can change these if you [Override Default Entities](Override Default Entities).  It is recommended your database table names match your entity names to provide canonical naming across your application.
