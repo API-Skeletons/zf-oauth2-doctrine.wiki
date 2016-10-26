@@ -10,7 +10,7 @@ Configuration
 
 * [Application Configuration](Application Configuration)
 * [Module Configuration](Module Configuration)
-* [Connecting to Your User Entity](Connecting to Your User Entity)
+* [User Entity Configuration](User Entity Configuration)
 
 
 Integration
