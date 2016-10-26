@@ -57,9 +57,3 @@ Add the default storage adapter to the zf-oauth default storage.  `zfcampus/zf-o
 'zf-oauth2' => array(
     'storage' => 'oauth2.doctrineadapter.default',
 ```
-
-
-User Entity
------------
-
-See [Connecting to Your User Entity](Connecting-to-Your-User-Entity) for details.
