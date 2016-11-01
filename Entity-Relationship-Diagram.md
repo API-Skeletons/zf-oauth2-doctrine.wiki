@@ -21,4 +21,4 @@ There is a one to one relationship from Client to PublicKey.  This is because th
 Database Table Namespaces
 -------------------------
 
-All OAuth2 tables are suffixed with _OAuth2 such as Client_OAuth2.  You can change these if you [Override Default Entities](Override Default Entities).  It is recommended your database table names match your entity names to provide canonical naming across your application.
+All OAuth2 tables are suffixed with _OAuth2 such as Client_OAuth2.  You can change these if you [Override Default Entities](Override Default Entities).  It is recommended your database table names match your entity names to provide canonical naming across your application.  See also [bushbaby/zf-oauth2-doctrine-mutatetablenames](https://github.com/basz/zf-oauth2-doctrine-mutatetablenames).
