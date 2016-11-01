@@ -28,4 +28,4 @@ Advanced
 
 Suggested Repositories
 ----------------------
-* [bushbaby/zf-oauth2-doctrine-mutatetablenames](https://github.com/bushbaby/zf-oauth2-doctrine-mutatetablenames) Allows configuration of the table names that this module uses without overriding default entities.
+* [bushbaby/zf-oauth2-doctrine-mutatetablenames](https://github.com/basz/zf-oauth2-doctrine-mutatetablenames) Allows configuration of the table names that this module uses without overriding default entities.
