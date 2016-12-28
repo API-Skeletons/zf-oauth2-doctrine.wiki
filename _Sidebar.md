@@ -28,4 +28,4 @@ Advanced
 
 Add-Ons
 -------
-* [Details of complimentary additions to this module](Add-Ons)
+* [Complimentary additions to this module](Add-Ons)
