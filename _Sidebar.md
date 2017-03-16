@@ -2,15 +2,15 @@ About
 -----------------
 
 * [Home](Home)
-* [Entity Relationship Diagram](Entity Relationship Diagram)
+* [Entity Relationship Diagram](Entity-Relationship-Diagram)
 
 
 Configuration
 -------------
 
-* [Application Configuration](Application Configuration)
-* [Module Configuration](Module Configuration)
-* [User Entity Configuration](User Entity Configuration)
+* [Application Configuration](Application-Configuration)
+* [Module Configuration](Module-Configuration)
+* [User Entity Configuration](User-Entity-Configuration)
 
 
 Integration
@@ -22,8 +22,8 @@ Integration
 
 Advanced
 --------
-* [Override Default Entities](Override Default Entities)
-* [Multiple OAuth2 Instances](Multiple OAuth2 Instances)
+* [Override Default Entities](Override-Default-Entities)
+* [Multiple OAuth2 Instances](Multiple-OAuth2-Instances)
 
 
 Add-Ons
