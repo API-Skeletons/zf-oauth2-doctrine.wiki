@@ -8,7 +8,7 @@ About
 Configuration
 -------------
 
-* [Application Configuration](Application_Configuration)
+* [Application Configuration](Application Configuration)
 * [Module Configuration](Module Configuration)
 * [User Entity Configuration](User Entity Configuration)
 
